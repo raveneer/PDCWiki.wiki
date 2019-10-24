@@ -31,7 +31,6 @@
 ![](http://optimal.inven.co.kr/upload/2019/02/26/bbs/i13128757141.gif)
 
 
-
 **액션**
 
 채굴 명령 : 채굴할 곳을 지정합니다.
